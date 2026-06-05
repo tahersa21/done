@@ -1,0 +1,3 @@
+- [CommandCode project structure](commandcode-project.md) — Full chatbot + API console; chatbot at `/`, API at `/api`, DB required for user_keys/request_logs/providers/routing_rules tables.
+- [Smart Routing only](smart-routing-only.md) — CC Keys and RC Keys completely removed; ALL requests route through Smart Routing engine; no more key pools.
+- [Console page architecture](console-architecture.md) — `/` is now the API Console (not the chatbot); chatbot moved to `/chat`; sendMessage takes 5 positional args not an object
